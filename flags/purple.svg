@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" width="300" height="200">
+  <rect x="0" y="0" width="300" height="200" fill="#6E2E98"/>
+  <!-- Crisp golden crescent moon opening toward the fly -->
+  <circle cx="148" cy="100" r="64" fill="#F4C838"/>
+  <circle cx="169" cy="100" r="51" fill="#6E2E98"/>
+  <!-- Golden 8-point radiant star floating cleanly inside the crescent -->
+  <polygon points="
+    176,66
+    180.5,91.5
+    191,84
+    184.5,95.5
+    210,100
+    184.5,104.5
+    191,116
+    180.5,108.5
+    176,134
+    171.5,108.5
+    161,116
+    167.5,104.5
+    142,100
+    167.5,95.5
+    161,84
+    171.5,91.5
+  " fill="#F4C838"/>
+</svg>

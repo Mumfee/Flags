@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" width="300" height="200">
+  <!-- Outer gold swallowtail silhouette with blocky Hytale stair-stepped V-notch -->
+  <polygon points="0,0 300,0 300,16.67 285,16.67 285,33.33 270,33.33 270,50 255,50 255,66.67 240,66.67 240,83.33 225,83.33 225,100 210,100 225,100 225,116.67 240,116.67 240,133.33 255,133.33 255,150 270,150 270,166.67 285,166.67 285,183.33 300,183.33 300,200 0,200" fill="#E8BD38"/>
+  <!-- Main emerald green cloth body -->
+  <polygon points="0,11 267,11 267,28.33 252,28.33 252,45 237,45 237,61.67 222,61.67 222,78.33 207,78.33 207,100 192,100 207,100 207,121.67 222,121.67 222,138.33 237,138.33 237,155 252,155 252,171.67 267,171.67 267,189 0,189" fill="#2D8A4D"/>
+  <!-- Thin inner golden pinstripe along top, hoist, and bottom ONLY (matching thumbnail) -->
+  <polyline points="268,21 12,21 12,179 268,179" fill="none" stroke="#E8BD38" stroke-width="4.5" stroke-linejoin="miter" stroke-linecap="butt"/>
+  <!-- Geometric gold corner hooks at top-left and bottom-left hoist corners -->
+  <polyline points="12,44 34,44 34,30 24,30 24,36" fill="none" stroke="#E8BD38" stroke-width="4.5" stroke-linejoin="miter" stroke-linecap="square"/>
+  <polyline points="12,156 34,156 34,170 24,170 24,164" fill="none" stroke="#E8BD38" stroke-width="4.5" stroke-linejoin="miter" stroke-linecap="square"/>
+</svg>
