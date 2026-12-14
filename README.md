@@ -11,6 +11,6 @@ https://raw.githubusercontent.com/Mumfee/Flags/main/flags/<filename>.svg
 ```
 
 ### Included Starter Flags
-- `https://raw.githubusercontent.com/Mumfee/Flags/main/flags/Thumbnail_Left_Tricolor.svg`
-- `https://raw.githubusercontent.com/Mumfee/Flags/main/flags/Thumbnail_Center_MoonStar.svg`
-- `https://raw.githubusercontent.com/Mumfee/Flags/main/flags/Thumbnail_Right_EmeraldSwallowtail.svg`
+- `https://raw.githubusercontent.com/Mumfee/Flags/main/flags/tri.svg`
+- `https://raw.githubusercontent.com/Mumfee/Flags/main/flags/purple.svg`
+- `https://raw.githubusercontent.com/Mumfee/Flags/main/flags/green.svg`
